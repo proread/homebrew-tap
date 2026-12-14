@@ -14,8 +14,7 @@ cask "proread" do
   version "0.2.0-alpha.51"
   sha256 "9280b0e830a7141f58da80bb7e8e1241ae6c05f100b9be08eab87d9797049b4c"
 
-  url "https://github.com/proread/reader/releases/download/v#{version}/Proread-#{version}-arm64.dmg",
-      verified: "github.com/proread/reader/"
+  url "https://github.com/proread/reader/releases/download/v#{version}/Proread-#{version}-arm64.dmg"
   name "Proread"
   desc "Local-first reader where your terminal agent answers questions about books"
   homepage "https://proread.ai/"
