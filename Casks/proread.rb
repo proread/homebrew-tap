@@ -11,8 +11,8 @@
 # On a new release, update `version` and `sha256`
 # (shasum -a 256 Proread-VERSION-arm64.dmg).
 cask "proread" do
-  version "0.2.0-alpha.50"
-  sha256 "c4d125574bede02228146f328580e9c7ee4296f5b2f8ec79776cfb2c3f79d1d1"
+  version "0.2.0-alpha.51"
+  sha256 "9280b0e830a7141f58da80bb7e8e1241ae6c05f100b9be08eab87d9797049b4c"
 
   url "https://github.com/proread/reader/releases/download/v#{version}/Proread-#{version}-arm64.dmg",
       verified: "github.com/proread/reader/"
